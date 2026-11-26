@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adventurous Life | Passeios e viagens em grupo saindo de Indaiatuba, Salto e Campinas</title>
+<meta name="description" content="Agenda 2027 da Adventurous Life: Pico do Lopo, São Thomé das Letras, Brotas, Curitiba e Morretes, Holambra, Aparecida e muito mais. Passeios em grupo com transporte e guia, saindo de Indaiatuba, Salto e Campinas. Agência com Cadastur.">
+<meta name="theme-color" content="#141414">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/logo-192.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Adventurous Life | Aventuras pelo mundo começam aqui">
+<meta property="og:description" content="Agenda 2027 de passeios e viagens em grupo saindo de Indaiatuba, Salto e Campinas. Reserve pelo WhatsApp.">
+<meta property="og:image" content="img/fotos/grupo-sao-thome.jpg">
+<meta property="og:locale" content="pt_BR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  "name": "Adventurous Life",
+  "slogan": "A vida é uma jornada, não um destino",
+  "description": "Agência de turismo de Indaiatuba/SP com passeios e viagens em grupo, com transporte e guia.",
+  "telephone": "+55 19 99237-5778",
+  "address": {"@type": "PostalAddress", "addressLocality": "Indaiatuba", "addressRegion": "SP", "addressCountry": "BR"},
+  "areaServed": ["Indaiatuba", "Salto", "Campinas"],
+  "sameAs": ["https://www.instagram.com/adventurousli_fe/"],
+  "logo": "img/logo-192.png"
+}
+</script>
+<style>
+:root{
+  --ink:#141414; --ink-2:#2a2a2a; --muted:#5d5652;
+  --paper:#FFF8F5; --blush:#FFEEEA; --blush-2:#F9DCD5;
+  --flag:#E2312B; --flag-dark:#B8221D;
+  --line:rgba(20,20,20,.12);
+  --radius:20px; --radius-sm:12px;
+  --shadow:0 18px 40px -18px rgba(40,10,5,.35);
+  --wrap:1200px;
+  --display:"Bricolage Grotesque", system-ui, sans-serif;
+  --body:"Figtree", system-ui, sans-serif;
+  --hand:"Caveat", cursive;
+  /* categorias */
+  --c-aventura:#2F6B4F; --c-familia:#E0832A; --c-fe:#3C5BA9; --c-praia:#1C8FA6; --c-fds:#8B3FA8; --c-cidades:#B8445E;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);color:var(--ink);background:var(--paper);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--flag);outline-offset:3px;border-radius:6px}
+.wrap{width:min(var(--wrap),100% - 40px);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+h1,h2,h3{font-family:var(--display);line-height:1.05;letter-spacing:-.02em;font-weight:800}
+h2{font-size:clamp(2rem,4.4vw,3.4rem)}
+.eyebrow{display:inline-flex;align-items:center;gap:.5em;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--flag)}
+.eyebrow svg{width:14px;height:14px}
+.lead{font-size:1.12rem;color:var(--muted);max-width:60ch}
+.hand{font-family:var(--hand);font-weight:700;color:var(--flag);font-size:1.6em;line-height:1}
+section{padding:clamp(72px,10vw,120px) 0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:24px;margin-bottom:40px}
+.sec-head h2{margin-top:10px}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;padding:15px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;transition:transform .2s, background .2s, box-shadow .2s;white-space:nowrap}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-wa{background:#1F9D55;color:#fff;box-shadow:0 10px 24px -10px rgba(31,157,85,.7)}
+.btn-wa:hover{background:#178647;transform:translateY(-2px)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:#000;transform:translateY(-2px)}
+.btn-ghost{border:2px solid var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.btn-light{background:#fff;color:var(--ink)}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(255,248,245,.86);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+.top.scrolled{border-color:var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:50px;height:auto}
+.brand b{font-family:var(--display);font-weight:800;font-size:1.15rem;letter-spacing:-.01em;line-height:1}
+.brand small{display:block;font-size:.72rem;color:var(--muted);font-weight:600;letter-spacing:.04em;margin-top:3px}
+.nav{display:flex;align-items:center;gap:6px}
+.nav a{text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 14px;border-radius:999px}
+.nav a:hover{background:var(--blush)}
+.nav .btn{padding:11px 18px;margin-left:8px}
+.menu-btn{display:none;width:46px;height:46px;border-radius:50%;background:var(--ink);color:#fff;align-items:center;justify-content:center}
+.menu-btn svg{width:22px;height:22px}
+
+/* hero */
+.hero{padding:clamp(28px,5vw,64px) 0 clamp(64px,8vw,100px);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(2.7rem,6.6vw,5.4rem);margin:18px 0 22px}
+.hero h1 .flagword{color:var(--flag);white-space:nowrap}
+.hero h1 svg{display:inline-block;width:.62em;height:.62em;vertical-align:baseline;margin-left:.08em;transform:translateY(.02em)}
+.hero .lead{margin-bottom:30px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:38px}
+.proof{display:flex;flex-wrap:wrap;gap:14px 28px;padding-top:26px;border-top:1px solid var(--line)}
+.proof div{display:flex;align-items:center;gap:10px;font-size:.92rem;color:var(--muted);line-height:1.3}
+.proof strong{display:block;color:var(--ink);font-size:1.05rem}
+.proof .stars{color:#F4B400;letter-spacing:1px}
+.hero-art{position:relative;aspect-ratio:4/4.6}
+.hero-art .main{position:absolute;inset:0 0 0 12%;border-radius:28px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-art .main img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero-art .polaroid{position:absolute;left:0;bottom:7%;width:44%;background:#fff;padding:9px 9px 34px;border-radius:6px;box-shadow:var(--shadow);transform:rotate(-6deg)}
+.hero-art .polaroid img{aspect-ratio:1;object-fit:cover;border-radius:3px}
+.hero-art .polaroid span{position:absolute;bottom:4px;left:0;right:0;text-align:center;font-family:var(--hand);font-size:1.35rem;font-weight:700}
+.ticket{position:absolute;right:-8px;top:7%;width:min(250px,62%);background:var(--ink);color:#fff;border-radius:18px;padding:16px 18px;box-shadow:var(--shadow);text-decoration:none;transition:transform .25s}
+.ticket:hover{transform:translateY(-4px) rotate(-1deg)}
+.ticket small{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#ffb4ae;font-weight:700}
+.ticket b{display:block;font-family:var(--display);font-size:1.2rem;line-height:1.15;margin:6px 0 8px}
+.ticket .t-row{display:flex;justify-content:space-between;gap:10px;font-size:.85rem;color:#d9d2cf;border-top:1px dashed rgba(255,255,255,.3);padding-top:8px}
+.ticket .t-row em{font-style:normal;color:#fff;font-weight:700}
+
+/* faixa de confiança */
+.trust{background:var(--ink);color:#fff;padding:22px 0}
+.trust .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 32px}
+.trust div{display:flex;align-items:center;gap:10px;font-weight:600;font-size:.95rem}
+.trust svg{width:22px;height:22px;color:#ff8a80;flex:none}
+
+/* agenda */
+#agenda{background:var(--paper)}
+.filters{display:flex;flex-direction:column;gap:14px;margin-bottom:34px}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-weight:600;font-size:.93rem;display:inline-flex;align-items:center;gap:8px;transition:all .2s}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip .dot{width:9px;height:9px;border-radius:50%}
+.chip .n{font-size:.78rem;opacity:.6}
+.months .chip{padding:8px 14px;font-size:.86rem}
+.months .chip[disabled]{opacity:.35;cursor:not-allowed}
+.result-line{font-size:.92rem;color:var(--muted);margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:26px}
+.card{background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .3s, box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card .pic{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--blush);display:block}
+.card .pic img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .pic img{transform:scale(1.04)}
+.stamp{position:absolute;top:12px;left:12px;background:#fff;border-radius:14px;padding:8px 10px 7px;text-align:center;min-width:58px;box-shadow:0 6px 16px -6px rgba(0,0,0,.35);line-height:1}
+.stamp b{display:block;font-family:var(--display);font-size:1.55rem;font-weight:800}
+.stamp span{display:block;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--flag);margin-top:3px}
+.badge-wk{position:absolute;top:12px;right:12px;background:var(--flag);color:#fff;font-size:.72rem;font-weight:700;padding:6px 10px;border-radius:999px;letter-spacing:.03em}
+.card .body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:4px 9px;border-radius:999px;color:#fff}
+.card h3{font-size:1.28rem;letter-spacing:-.01em}
+.card h3 a{text-decoration:none}
+.card h3 a::after{content:"";position:absolute;inset:0}
+.card{position:relative}
+.card .meta{font-size:.9rem;color:var(--muted);display:flex;align-items:center;gap:6px}
+.card .meta svg{width:16px;height:16px;flex:none}
+.card .actions{margin-top:auto;padding-top:10px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.card .more{font-weight:700;font-size:.95rem;display:inline-flex;align-items:center;gap:6px}
+.card .more svg{width:18px;height:18px;transition:transform .25s}
+.card:hover .more svg{transform:translateX(4px)}
+.card .wa-mini{position:relative;z-index:2;width:44px;height:44px;border-radius:50%;background:#1F9D55;color:#fff;display:flex;align-items:center;justify-content:center;transition:transform .2s}
+.card .wa-mini:hover{transform:scale(1.08)}
+.card .wa-mini svg{width:22px;height:22px}
+.card.past{opacity:.55}
+.empty{padding:40px;text-align:center;background:#fff;border-radius:var(--radius);border:1px dashed var(--line);color:var(--muted)}
+.show-past{margin-top:26px;text-align:center}
+.show-past button{font-weight:600;color:var(--muted);text-decoration:underline;text-underline-offset:4px}
+
+/* como funciona */
+#como{background:var(--blush)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
+.step{background:#fff;border-radius:var(--radius);padding:30px 26px;position:relative}
+.step::before{counter-increment:s;content:counter(s);font-family:var(--display);font-weight:800;font-size:3.6rem;line-height:1;color:var(--blush-2);position:absolute;top:18px;right:22px}
+.step .ico{width:54px;height:54px;border-radius:16px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.step .ico svg{width:26px;height:26px}
+.step h3{font-size:1.35rem;margin-bottom:8px}
+.step p{color:var(--muted);font-size:.98rem}
+.points{margin-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.point{display:flex;gap:14px;align-items:flex-start;padding:18px 6px}
+.point svg{width:26px;height:26px;color:var(--flag);flex:none;margin-top:2px}
+.point b{display:block}
+.point span{font-size:.93rem;color:var(--muted)}
+
+/* calendário */
+.cal{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,80px);align-items:center}
+.cal-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transform:rotate(1.5deg);transition:transform .3s;display:block}
+.cal-img:hover{transform:rotate(0) scale(1.01)}
+.cal-copy .hand{display:block;margin:20px 0 26px;font-size:2.1rem}
+.cal-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 22px;margin:22px 0 30px;font-size:.95rem}
+.cal-list li{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--line)}
+.cal-list b{font-family:var(--display);min-width:58px;color:var(--flag)}
+
+/* avaliações */
+#avaliacoes{background:var(--ink);color:#fff}
+#avaliacoes .lead{color:#c9c1bd}
+#avaliacoes .eyebrow{color:#ff8a80}
+.g-score{display:flex;align-items:center;gap:18px;background:#fff;color:var(--ink);border-radius:18px;padding:16px 22px;text-decoration:none}
+.g-score .num{font-family:var(--display);font-size:2.6rem;font-weight:800;line-height:1}
+.g-score .stars{color:#F4B400;font-size:1.1rem;letter-spacing:2px}
+.g-score small{display:block;color:var(--muted);font-size:.85rem}
+.reviews{columns:3 300px;column-gap:22px}
+.review{break-inside:avoid;background:#1f1f1f;border:1px solid #2f2f2f;border-radius:var(--radius);padding:24px;margin-bottom:22px}
+.review .stars{color:#F4B400;letter-spacing:2px;margin-bottom:12px}
+.review p{font-size:1.02rem;line-height:1.55;color:#eee}
+.review footer{display:flex;align-items:center;gap:12px;margin-top:18px;font-size:.9rem;color:#aaa}
+.review .av{width:38px;height:38px;border-radius:50%;background:var(--flag);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.review footer b{color:#fff;display:block}
+.reviews-note{font-size:.85rem;color:#9a928e;margin-top:8px}
+
+/* galeria */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px}
+.gallery figure{position:relative;border-radius:16px;overflow:hidden;background:var(--blush)}
+.gallery figure img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gallery figure:hover img{transform:scale(1.05)}
+.gallery figcaption{position:absolute;left:10px;bottom:10px;background:rgba(20,20,20,.75);color:#fff;font-size:.8rem;font-weight:600;padding:5px 10px;border-radius:999px;backdrop-filter:blur(6px)}
+.gallery .tall{grid-row:span 2}
+.gallery .wide{grid-column:span 2}
+
+/* sobre */
+#sobre{background:var(--blush)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:center}
+.about-pics{position:relative;aspect-ratio:1}
+.about-pics img{position:absolute;border-radius:22px;object-fit:cover;box-shadow:var(--shadow)}
+.about-pics .a1{inset:0 22% 18% 0;width:78%;height:82%}
+.about-pics .a2{right:0;bottom:0;width:52%;height:56%;border:8px solid var(--blush)}
+.about p{margin-bottom:16px;color:var(--ink-2)}
+.cadastur{display:flex;align-items:center;gap:16px;background:#fff;border-radius:18px;padding:18px 20px;margin:26px 0;border:1px solid var(--line)}
+.cadastur .seal{width:56px;height:56px;border-radius:50%;background:#0B6B3A;color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
+.cadastur .seal svg{width:30px;height:30px}
+.cadastur b{display:block}
+.cadastur span{font-size:.9rem;color:var(--muted)}
+.team{display:flex;gap:10px;flex-wrap:wrap}
+.team a{display:inline-flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:8px 14px 8px 8px;text-decoration:none;font-weight:600;font-size:.92rem;border:1px solid var(--line)}
+.team a span{width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:.8rem}
+
+/* faq */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,80px)}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;font-weight:700;font-size:1.08rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--display);font-size:1.7rem;font-weight:500;transition:transform .25s;color:var(--flag)}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 18px;color:var(--muted);max-width:62ch}
+
+/* CTA final */
+.final{position:relative;color:#fff;padding:clamp(90px,12vw,150px) 0;overflow:hidden;text-align:center}
+.final img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.final::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.55),rgba(10,10,10,.8));z-index:-1}
+.final h2{font-size:clamp(2.4rem,6vw,4.6rem);max-width:14ch;margin:14px auto 18px}
+.final p{color:#e7e2df;max-width:48ch;margin:0 auto 32px;font-size:1.1rem}
+.final .eyebrow{color:#ffb4ae}
+
+/* footer */
+footer.site{background:#0d0d0d;color:#bdb5b1;padding:64px 0 28px;font-size:.95rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
+.foot img{width:92px;margin-bottom:16px}
+.foot h4{color:#fff;font-family:var(--display);font-size:1.05rem;margin-bottom:14px}
+.foot ul{list-style:none;display:grid;gap:8px}
+.foot a{text-decoration:none}
+.foot a:hover{color:#fff}
+.foot .hand{font-size:1.5rem;color:#ff8a80;display:block;margin-top:8px}
+.copy{margin-top:48px;padding-top:22px;border-top:1px solid #262626;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.85rem;color:#7d7570}
+
+/* WhatsApp flutuante */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:#1F9D55;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.45);transition:transform .2s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:32px;height:32px}
+.wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #1F9D55;animation:pulse 2.4s infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+
+/* página do roteiro */
+.trip-page{position:fixed;inset:0;z-index:100;background:var(--paper);overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .3s, visibility .3s;overscroll-behavior:contain}
+.trip-page.open{opacity:1;visibility:visible}
+.trip-bar{position:sticky;top:0;z-index:2;background:rgba(255,248,245,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.trip-bar .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:12px}
+.back{display:inline-flex;align-items:center;gap:8px;font-weight:700;padding:10px 14px 10px 10px;border-radius:999px}
+.back:hover{background:var(--blush)}
+.back svg{width:20px;height:20px}
+.share{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.92rem;padding:10px 14px;border-radius:999px;border:1.5px solid var(--line)}
+.share svg{width:18px;height:18px}
+.trip{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,64px);padding:40px 0 70px;align-items:start}
+.trip-art{position:sticky;top:96px}
+.trip-art img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%}
+.trip-art small{display:block;text-align:center;margin-top:10px;font-size:.82rem;color:var(--muted)}
+.trip h1{font-size:clamp(2.2rem,4.6vw,3.6rem);margin:14px 0 14px}
+.trip .when{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 24px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-weight:600;font-size:.93rem}
+.pill svg{width:18px;height:18px;color:var(--flag)}
+.trip .desc{font-size:1.1rem;color:var(--ink-2);margin-bottom:30px}
+.trip h2{font-size:1.45rem;margin:34px 0 14px;letter-spacing:-.01em}
+.hl{list-style:none;display:grid;gap:12px}
+.hl li{display:flex;gap:14px;background:#fff;border-radius:14px;padding:14px 16px;border:1px solid var(--line)}
+.hl li b{display:block}
+.hl li span{color:var(--muted);font-size:.95rem}
+.hl .n{width:32px;height:32px;border-radius:10px;background:var(--blush);color:var(--flag);font-family:var(--display);font-weight:800;display:flex;align-items:center;justify-content:center;flex:none}
+.inc{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.inc li{display:flex;align-items:center;gap:10px;font-weight:600;font-size:.97rem}
+.inc svg{width:22px;height:22px;color:#1F9D55;flex:none}
+.box{background:var(--ink);color:#fff;border-radius:var(--radius);padding:26px;margin-top:36px}
+.box h3{font-size:1.4rem;margin-bottom:6px}
+.box p{color:#cfc8c4;font-size:.97rem;margin-bottom:18px}
+.box ul{list-style:none;display:grid;gap:8px;margin-bottom:22px;font-size:.95rem}
+.box li{display:flex;gap:10px}
+.box li svg{width:18px;height:18px;color:#ff8a80;flex:none;margin-top:3px}
+.box .btn{width:100%}
+.related{border-top:1px solid var(--line);padding:56px 0 90px}
+.related h2{font-size:1.9rem;margin-bottom:26px}
+
+/* lightbox calendário */
+.lb{position:fixed;inset:0;z-index:120;background:rgba(10,10,10,.9);display:none;align-items:center;justify-content:center;padding:20px}
+.lb.open{display:flex}
+.lb img{max-height:92vh;width:auto;border-radius:12px}
+.lb button{position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;background:#fff;color:var(--ink);font-size:1.6rem;line-height:1}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease, transform .7s ease}
+.rv.in{opacity:1;transform:none}
+
+/* responsivo */
+@media (max-width:1020px){
+  .nav a:not(.btn){display:none}
+  .hero .wrap,.cal,.about,.faq,.trip{grid-template-columns:1fr}
+  .hero-art{max-width:560px;width:100%;margin:0 auto}
+  .steps,.points{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:190px}
+  .trip-art{position:static;max-width:420px;width:100%;margin:0 auto;order:2}
+  .cal-img{max-width:560px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .top .wrap{height:66px}
+  .brand img{width:42px}
+  .brand small{display:none}
+  .nav .btn span{display:none}
+  .nav .btn{padding:11px;margin:0}
+  .hero h1 .flagword{white-space:normal}
+  .hero-cta .btn{flex:1 1 100%}
+  .ticket{right:0;top:3%}
+  .grid{grid-template-columns:1fr 1fr;gap:12px}
+  .card .body{padding:12px 12px 14px;gap:6px}
+  .card h3{font-size:1.02rem}
+  .card .meta{font-size:.8rem}
+  .card .more{font-size:.85rem}
+  .card .more svg{display:none}
+  .card .wa-mini{width:38px;height:38px}
+  .stamp{min-width:48px;padding:6px 8px 5px;top:8px;left:8px}
+  .stamp b{font-size:1.25rem}
+  .badge-wk{top:8px;right:8px;font-size:.62rem;padding:4px 7px}
+  .tag{font-size:.62rem;padding:3px 7px}
+  .cal-list{grid-template-columns:1fr}
+  .inc{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr}
+  .gallery{grid-auto-rows:150px;gap:10px}
+  .gallery .wide{grid-column:span 2}
+  .wa-float{width:56px;height:56px;right:14px;bottom:14px}
+  .share span{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.27.49 1.7.63.71.23 1.36.2 1.88.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.93.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.9.99 6.68 2.77a9.37 9.37 0 0 1 2.76 6.68c0 5.2-4.24 9.43-9.46 9.43m8.04-17.48A11.3 11.3 0 0 0 12.05.7C5.78.7.68 5.8.68 12.06c0 2 .52 3.96 1.52 5.68L.58 23.3l5.7-1.5a11.36 11.36 0 0 0 5.76 1.47h.01c6.26 0 11.36-5.1 11.37-11.36 0-3.03-1.18-5.89-3.33-8.03"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path fill="currentColor" d="M5 2h2v20H5zM8 3h11l-2.6 4L19 11H8z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></g></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".14"/><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M7.5 12.5l3 3 6-6.5"/></symbol>
+  <symbol id="i-bus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16M8 21v-3M16 21v-3"/><circle cx="8" cy="14.5" r=".6" fill="currentColor"/><circle cx="16" cy="14.5" r=".6" fill="currentColor"/></g></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></g></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M2.5 10h19M6 15h4"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 2.5l8 3v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></g></symbol>
+  <symbol id="i-mountain" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M2 20l7-12 4 6 3-4 6 10zM9 3v5M9 3h4l-1 1.5L13 6H9"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></g></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></g></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h10"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+</svg>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Adventurous Life, início">
+      <img src="img/logo.png" alt="" width="50" height="50">
+      <div><b>Adventurous Life</b><small>Agência de turismo · Indaiatuba/SP</small></div>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#agenda">Agenda 2027</a>
+      <a href="#como">Como funciona</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#sobre">Quem somos</a>
+      <a class="btn btn-wa" data-wa href="#"><svg><use href="#i-wa"/></svg><span>Reservar</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="rv">
+      <span class="eyebrow"><svg><use href="#i-flag"/></svg>Passeios e viagens em grupo</span>
+      <h1>Aventuras pelo mundo começam <span class="flagword">aqui<svg aria-hidden="true" style="color:var(--flag)"><use href="#i-flag"/></svg></span></h1>
+      <p class="lead">Trilhas com nascer do sol acima das nuvens, rafting em Brotas, fins de semana em São Thomé e Curitiba, dias em família e roteiros de fé. Saídas de Salto, Indaiatuba e Campinas, com transporte e guia acompanhando o grupo.</p>
+      <div class="hero-cta">
+        <a class="btn btn-dark" href="#agenda">Ver a agenda 2027 <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-wa" data-wa href="#"><svg><use href="#i-wa"/></svg>Falar no WhatsApp</a>
+      </div>
+      <div class="proof">
+        <div><span class="stars" aria-hidden="true">★★★★★</span><span><strong>5,0 no Google</strong>59 avaliações</span></div>
+        <div><svg width="26" height="26" style="color:var(--flag)"><use href="#i-mountain"/></svg><span><strong data-count>+25 roteiros</strong>na agenda 2027</span></div>
+        <div><svg width="26" height="26" style="color:var(--flag)"><use href="#i-shield"/></svg><span><strong>Cadastur</strong>agência regularizada</span></div>
+      </div>
+    </div>
+    <div class="hero-art rv">
+      <div class="main"><img src="img/fotos/nascer-do-sol-pico.jpg" alt="Viajante sentada no alto da montanha olhando o mar de nuvens ao nascer do sol no Pico do Lopo" fetchpriority="high"></div>
+      <figure class="polaroid"><img src="img/fotos/grupo-pico-do-lopo.jpg" alt="Grupo da Adventurous Life com a bandeira da agência no Pico do Lopo" loading="lazy"><span>Pico do Lopo</span></figure>
+      <a class="ticket" id="next-ticket" href="#agenda"><small>Próxima saída</small><b>Confira a agenda</b><div class="t-row"><span>Vagas limitadas</span><em>Ver →</em></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- FAIXA -->
+<div class="trust">
+  <div class="wrap">
+    <div><svg><use href="#i-bus"/></svg>Transporte incluso em todos os roteiros</div>
+    <div><svg><use href="#i-user"/></svg>Guia acompanhando o grupo</div>
+    <div><svg><use href="#i-pin"/></svg>Saídas de Salto, Indaiatuba e Campinas</div>
+    <div><svg><use href="#i-card"/></svg>Parcelamento no cartão</div>
+  </div>
+</div>
+
+<!-- AGENDA -->
+<section id="agenda">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <span class="eyebrow"><svg><use href="#i-cal"/></svg>Agenda de saídas</span>
+        <h2>Escolha sua próxima aventura</h2>
+      </div>
+      <p class="lead">Filtre pelo tipo de passeio ou pelo mês. Cada roteiro tem a data, o que está incluso e um botão para reservar direto no WhatsApp.</p>
+    </div>
+    <div class="filters rv">
+      <div class="chips" id="cat-chips" role="group" aria-label="Filtrar por tipo de passeio"></div>
+      <div class="chips months" id="month-chips" role="group" aria-label="Filtrar por mês"></div>
+    </div>
+    <p class="result-line" id="result-line" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+    <div class="show-past" id="show-past" hidden><button type="button">Ver também os passeios que já aconteceram</button></div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <span class="eyebrow"><svg><use href="#i-flag"/></svg>Simples assim</span>
+        <h2>Como reservar seu passeio</h2>
+      </div>
+      <p class="lead">Você só se preocupa em aproveitar. A Adventurous Life cuida do transporte, do roteiro e da organização do dia.</p>
+    </div>
+    <div class="steps">
+      <article class="step rv"><div class="ico"><svg><use href="#i-search"/></svg></div><h3>Escolha o roteiro</h3><p>Navegue pela agenda, veja a data e tudo o que o pacote inclui.</p></article>
+      <article class="step rv"><div class="ico"><svg><use href="#i-wa"/></svg></div><h3>Chame no WhatsApp</h3><p>O botão já envia o nome do passeio. A equipe passa valores, formas de pagamento e garante sua vaga.</p></article>
+      <article class="step rv"><div class="ico"><svg><use href="#i-bus"/></svg></div><h3>É só embarcar</h3><p>No dia, você sai da região com o grupo e o guia. A gente leva você até o destino.</p></article>
+    </div>
+    <div class="points">
+      <div class="point rv"><svg><use href="#i-card"/></svg><div><b>Parcelamento no cartão</b><span>Consulte as condições de cada passeio pelo WhatsApp.</span></div></div>
+      <div class="point rv"><svg><use href="#i-clock"/></svg><div><b>Vagas limitadas</b><span>Os grupos têm número fechado de lugares. Reserve com antecedência.</span></div></div>
+      <div class="point rv"><svg><use href="#i-shield"/></svg><div><b>Agência com Cadastur</b><span>Cadastro no Ministério do Turismo para você viajar tranquilo.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CALENDÁRIO -->
+<section id="calendario">
+  <div class="wrap cal">
+    <button class="cal-img rv" type="button" id="open-cal" aria-label="Ampliar o calendário de viagens 2027">
+      <img src="img/calendario-2027.jpg" alt="Arte do Calendário de Viagens 2027 da Adventurous Life com todas as datas do ano" loading="lazy">
+    </button>
+    <div class="cal-copy rv">
+      <span class="eyebrow"><svg><use href="#i-cal"/></svg>Calendário 2027</span>
+      <h2>O ano inteiro de viagens já está marcado</h2>
+      <span class="hand">Mais que viagens, boas lembranças!</span>
+      <p class="lead">Salve o calendário, combine com a família e os amigos e garanta as datas que vocês não querem perder.</p>
+      <ul class="cal-list" id="cal-list"></ul>
+      <a class="btn btn-ghost" href="#agenda">Ver todos os roteiros <svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- AVALIAÇÕES -->
+<section id="avaliacoes">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <span class="eyebrow"><svg><use href="#i-chat"/></svg>Quem viajou, recomenda</span>
+        <h2>Avaliações de quem já viveu a experiência</h2>
+      </div>
+      <a class="g-score" href="https://www.google.com/maps/search/Adventurous+Life+Indaiatuba" target="_blank" rel="noopener">
+        <span class="num">5,0</span>
+        <span><span class="stars" aria-hidden="true">★★★★★</span><small>59 avaliações no Google</small></span>
+      </a>
+    </div>
+    <div class="reviews" id="reviews"></div>
+    <p class="reviews-note">Avaliações públicas do perfil da Adventurous Life no Google.</p>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section id="galeria">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <span class="eyebrow"><svg><use href="#i-flag"/></svg>Bandeira no topo</span>
+        <h2>Quem já viajou com a gente</h2>
+      </div>
+      <p class="lead">Cada viagem leva sonhos, cria memórias e fortalece amizades. Algumas das turmas que já levaram a bandeira da Adventurous Life por aí.</p>
+    </div>
+    <div class="gallery">
+      <figure class="tall wide rv"><img src="img/fotos/grupo-sao-thome.jpg" alt="Turma da Adventurous Life com a bandeira em São Thomé das Letras" loading="lazy"><figcaption>São Thomé das Letras</figcaption></figure>
+      <figure class="tall rv"><img src="img/fotos/pico-neblina.jpg" alt="Grupo no cume do Pico do Lopo entre a neblina" loading="lazy"><figcaption>Pico do Lopo</figcaption></figure>
+      <figure class="rv"><img src="img/fotos/rafting-brotas.jpg" alt="Grupo com coletes e capacetes depois do rafting em Brotas" loading="lazy"><figcaption>Rafting em Brotas</figcaption></figure>
+      <figure class="rv"><img src="img/fotos/campos-do-jordao.jpg" alt="Grupo no portal de Campos do Jordão" loading="lazy"><figcaption>Campos do Jordão</figcaption></figure>
+      <figure class="tall rv"><img src="img/fotos/holambra-moinho.jpg" alt="Grupo em frente ao moinho holandês em Holambra" loading="lazy"><figcaption>Holambra</figcaption></figure>
+      <figure class="rv"><img src="img/fotos/vinicola-sao-roque.jpg" alt="Clientes com a bandeira da agência em vinícola de São Roque" loading="lazy"><figcaption>São Roque</figcaption></figure>
+      <figure class="rv"><img src="img/fotos/aparecida.jpg" alt="Grupo diante da Basílica de Aparecida" loading="lazy"><figcaption>Aparecida</figcaption></figure>
+      <figure class="tall rv"><img src="img/fotos/vale-das-ostras.jpg" alt="Turma na trilha do Vale do Ribeira" loading="lazy"><figcaption>Vale do Ribeira</figcaption></figure>
+      <figure class="wide rv"><img src="img/fotos/grupo-viagem.jpg" alt="Grupo grande de viajantes com a bandeira da Adventurous Life" loading="lazy"><figcaption>Bate-volta em grupo</figcaption></figure>
+      <figure class="wide rv"><img src="img/fotos/monte-verde.jpg" alt="Grupo no portal de Monte Verde" loading="lazy"><figcaption>Monte Verde</figcaption></figure>
+      <figure class="wide rv"><img src="img/fotos/praia-grupo.jpg" alt="Turma reunida entre coqueiros em dia de praia" loading="lazy"><figcaption>Dia de praia</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <div class="wrap about">
+    <div class="about-pics rv">
+      <img class="a1" src="img/fotos/sao-thome-letreiro.jpg" alt="Grupo em frente ao letreiro de São Thomé das Letras" loading="lazy">
+      <img class="a2" src="img/fotos/pico-grupo-2.jpg" alt="Turma no topo da montanha com a bandeira da Adventurous Life" loading="lazy">
+    </div>
+    <div class="rv">
+      <span class="eyebrow"><svg><use href="#i-flag"/></svg>Quem somos</span>
+      <h2>A vida é uma jornada, não um destino</h2>
+      <p style="margin-top:22px">A Adventurous Life é uma agência de turismo de Indaiatuba que transforma um domingo comum em uma história para contar. São passeios de um dia e fins de semana em grupo, com roteiro pensado, transporte e guia, para você só se preocupar em aproveitar.</p>
+      <p>Tem aventura para quem gosta de trilha, rapel e cachoeira; dias em família em parques e zoológico; cidades charmosas do interior; praia; e roteiros de fé. Em todos eles, o mesmo cuidado com cada pessoa do grupo.</p>
+      <div class="cadastur">
+        <div class="seal"><svg><use href="#i-shield"/></svg></div>
+        <div><b>Cadastrada no Cadastur</b><span>Registro no Ministério do Turismo · CNPJ 65.412.452/0001-26</span></div>
+      </div>
+      <div class="team">
+        <a href="https://www.instagram.com/jhe_cristinaa/" target="_blank" rel="noopener"><span>J</span>Jhe Cristina</a>
+        <a href="https://www.instagram.com/eve.re.santos/" target="_blank" rel="noopener"><span>E</span>Eve Santos</a>
+        <a href="https://www.instagram.com/adventurousli_fe/" target="_blank" rel="noopener"><span><svg width="16" height="16"><use href="#i-ig"/></svg></span>@adventurousli_fe</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="duvidas">
+  <div class="wrap faq">
+    <div class="rv">
+      <span class="eyebrow"><svg><use href="#i-chat"/></svg>Dúvidas frequentes</span>
+      <h2>Antes de embarcar</h2>
+      <p class="lead" style="margin:18px 0 26px">Não achou o que procurava? Chame a equipe no WhatsApp.</p>
+      <a class="btn btn-wa" data-wa href="#"><svg><use href="#i-wa"/></svg>Tirar uma dúvida</a>
+    </div>
+    <div class="rv">
+      <details open><summary>Como faço para reservar?</summary><p>Escolha o roteiro na agenda e toque em “Quero reservar”. O WhatsApp abre com o nome e a data do passeio já escritos. A equipe confirma a vaga, os valores e a forma de pagamento.</p></details>
+      <details><summary>De onde saem os passeios?</summary><p>As saídas são da região: Salto, Indaiatuba e Campinas. O ponto e o horário de embarque de cada roteiro são confirmados no momento da reserva.</p></details>
+      <details><summary>Posso parcelar?</summary><p>Sim, há parcelamento no cartão. As condições podem variar de um roteiro para outro, então confirme pelo WhatsApp.</p></details>
+      <details><summary>O que está incluso nos pacotes?</summary><p>Todos os roteiros incluem transporte. A maioria inclui guia, e muitos incluem ingresso, refeições, atividades e até hospedagem nos fins de semana. Cada página de roteiro mostra a lista completa.</p></details>
+      <details><summary>Preciso ter experiência com trilha?</summary><p>Depende do roteiro. O Pico do Lopo tem trilha leve. A Pedra do Baú é de nível médio a alto e exige disposição. Na página de cada passeio você vê o que esperar. Na dúvida, pergunte à equipe.</p></details>
+      <details><summary>A agência é regularizada?</summary><p>Sim. A Adventurous Life é cadastrada no Cadastur, o cadastro de prestadores de serviços turísticos do Ministério do Turismo.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final">
+  <img src="img/fotos/pedras-cachoeira.jpg" alt="" loading="lazy">
+  <div class="wrap rv">
+    <span class="eyebrow"><svg><use href="#i-flag"/></svg>Bora viver?</span>
+    <h2>Que o nosso arrependimento nunca seja o de não ter vivido</h2>
+    <p>Chame a família, reúna os amigos e venha colecionar experiências com a Adventurous Life.</p>
+    <a class="btn btn-wa" data-wa href="#"><svg><use href="#i-wa"/></svg>Quero viajar com vocês</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <img src="img/logo-light.png" alt="Adventurous Life">
+        <p>Agência de turismo de Indaiatuba/SP. Passeios e viagens em grupo, com saídas de Salto, Indaiatuba e Campinas.</p>
+        <span class="hand">A gente leva você até o destino.</span>
+      </div>
+      <div>
+        <h4>Navegue</h4>
+        <ul><li><a href="#agenda">Agenda 2027</a></li><li><a href="#como">Como funciona</a></li><li><a href="#calendario">Calendário</a></li><li><a href="#avaliacoes">Avaliações</a></li><li><a href="#duvidas">Dúvidas</a></li></ul>
+      </div>
+      <div>
+        <h4>Tipos de passeio</h4>
+        <ul id="foot-cats"></ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a data-wa href="#">WhatsApp (19) 99237-5778</a></li>
+          <li><a href="https://www.instagram.com/adventurousli_fe/" target="_blank" rel="noopener">Instagram @adventurousli_fe</a></li>
+          <li>Indaiatuba/SP</li>
+          <li>Cadastur · CNPJ 65.412.452/0001-26</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy"><span>© <span id="yr">2026</span> Adventurous Life. Todos os direitos reservados.</span><span>Aventuras pelo mundo começam aqui 🚩</span></div>
+  </div>
+</footer>
+
+<a class="wa-float" data-wa href="#" aria-label="Falar com a Adventurous Life no WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<!-- Página do roteiro -->
+<div class="trip-page" id="trip-page" role="dialog" aria-modal="true" aria-labelledby="trip-title" aria-hidden="true">
+  <div class="trip-bar"><div class="wrap">
+    <button class="back" type="button" id="trip-back"><svg><use href="#i-back"/></svg>Voltar para a agenda</button>
+    <button class="share" type="button" id="trip-share"><svg><use href="#i-share"/></svg><span>Compartilhar</span></button>
+  </div></div>
+  <div id="trip-content"></div>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Calendário de viagens 2027">
+  <button type="button" id="lb-close" aria-label="Fechar">×</button>
+  <img src="img/calendario-2027.jpg" alt="Calendário de Viagens 2027 da Adventurous Life">
+</div>
+
+<script>
+const WA = "5519992375778";
+const CATS = {
+  aventura:{label:"Aventura", color:"var(--c-aventura)"},
+  familia:{label:"Família", color:"var(--c-familia)"},
+  fe:{label:"Fé", color:"var(--c-fe)"},
+  praia:{label:"Praia", color:"var(--c-praia)"},
+  fds:{label:"Fim de semana", color:"var(--c-fds)"},
+  cidades:{label:"Cidades e sabores", color:"var(--c-cidades)"}
+};
+
+const TRIPS = [
+ {slug:"praia-da-enseada-guaruja-dez-2026", title:"Praia da Enseada – Guarujá", local:"Guarujá/SP", date:"2026-12-06", cats:["praia"], img:"guaruja-dez26",
+  desc:"Bate e volta para passar o domingo inteirinho de pé na areia, sol e mar em uma das praias mais conhecidas do Guarujá. Chame a família e os amigos e venha relaxar com a gente.",
+  hl:[["Dia livre na praia","Aproveite a Enseada no seu ritmo: mar, quiosques e orla."],["Bate e volta","Sem se preocupar com estrada ou estacionamento."]],
+  inc:["Transporte","Guia acompanhando o grupo","Dia livre na praia"]},
+ {slug:"brotas-dez-2026", title:"Brotas – Rafting e aventura", local:"Brotas/SP", date:"2026-12-13", cats:["aventura"], img:"brotas-dez26",
+  desc:"Um dia completo na capital do turismo de aventura: rafting nas corredeiras, stand up paddle, canoagem, tirolesa e cachoeira, com muita diversão e segurança.",
+  hl:[["Rafting","Descida das corredeiras em equipe."],["Stand up, canoagem e tirolesa","Atividades para viver o rio de vários jeitos."],["Cachoeira","Para fechar o dia em contato com a natureza."]],
+  inc:["Transporte","Guia","Almoço","Rafting","Stand up paddle","Canoagem","Tirolesa","Cachoeira"]},
+ {slug:"boituva-voo-de-balao", title:"Boituva – Voo de balão", local:"Boituva/SP", date:"2026-12-20", cats:["aventura"], img:"boituva-balao",
+  desc:"Começar o domingo nas alturas, vendo Boituva de um jeito totalmente diferente. Um daqueles momentos que viram história.",
+  hl:[["Voo de balão","Com seguro aeronáutico incluso."],["Café da manhã","Depois do voo, para celebrar."],["Fotos do passeio","Registros durante a experiência."]],
+  inc:["Transporte","Voo de balão","Café da manhã","Seguro aeronáutico","Fotos durante o passeio","Guia acompanhando o grupo"]},
+ {slug:"missa-padre-marcelo-mercadao-liberdade", title:"Missa com Padre Marcelo Rossi + Mercadão + Liberdade", local:"São Paulo/SP", date:"2027-01-10", cats:["fe","cidades"], img:"missa-padre-marcelo",
+  desc:"Um dia para alimentar a fé, agradecer pela vida e começar o ano com o coração renovado. Depois da Santa Missa, o passeio continua por dois lugares muito queridos de São Paulo.",
+  hl:[["Santa Missa com Padre Marcelo Rossi","Um momento de fé, emoção e conexão com Deus."],["Mercado Municipal","Tempo para explorar os sabores e as delícias tradicionais."],["Bairro da Liberdade","Um pedacinho do Japão em São Paulo, com lojinhas e gastronomia oriental."]],
+  inc:["Transporte","Guia acompanhante","Participação na Santa Missa","Visita ao Mercado Municipal","Passeio pela Liberdade"]},
+ {slug:"parque-da-monica", title:"Parque da Mônica", local:"São Paulo/SP", date:"2027-01-17", cats:["familia"], img:"parque-da-monica",
+  desc:"E se você pudesse voltar a ser criança por um dia e ainda ver seu filho viver essa magia? Um dia inteiro com a Turma da Mônica, sem se preocupar com estrada, estacionamento ou organização.",
+  hl:[["Personagens de pertinho","Mônica, Cebolinha, Magali e Cascão."],["Dia livre no parque","Atrações e fotos para toda a família. Adulto também entra na brincadeira!"]],
+  inc:["Transporte","Guia acompanhante","Ingresso do parque","Dia livre nas atrações"]},
+ {slug:"green-camp", title:"Green Camp", local:"Interior de SP", date:"2027-01-24", cats:["familia"], img:"green-camp",
+  desc:"Um dia inteiro de diversão, aventura e lazer para reunir a família e os amigos. Parque aquático, parque de diversões, pesca esportiva e almoço incluso.",
+  hl:[["Parque aquático","Para se refrescar e aproveitar o calor."],["Parque de diversões e trenzinho","Atrações para curtir o dia."],["Pesca esportiva","Uma experiência diferente para quem gosta."]],
+  inc:["Transporte","Guia local","Ingresso","Almoço","Parque aquático","Parque de diversões","Pesca esportiva","Passeio de trenzinho"]},
+ {slug:"por-do-sol-pedra-da-cruz", title:"Pôr do sol na Pedra da Cruz + cachoeira", local:"Interior de SP", date:"2027-02-14", cats:["aventura"], img:"pedra-da-cruz",
+  desc:"Chegar ao alto de uma formação rochosa e ver o céu ganhar tons de laranja, dourado e vermelho. Um roteiro para trocar um domingo comum por uma experiência especial.",
+  hl:[["Caminhada na natureza","Até a Pedra da Cruz."],["Pôr do sol","Contemplação em um cenário incrível."],["Cachoeira","Para completar o roteiro."]],
+  inc:["Transporte","Guia local","Passeio na Pedra da Cruz","Experiência de pôr do sol","Visita à cachoeira"]},
+ {slug:"thermas-sao-pedro", title:"Thermas São Pedro", local:"São Pedro/SP", date:"2027-02-21", cats:["familia"], img:"thermas-sao-pedro",
+  desc:"Um domingo de águas quentinhas, toboáguas e diversão para todas as idades. Você só se preocupa em aproveitar.",
+  hl:[["Piscinas termais","Para relaxar nas águas quentinhas."],["Toboáguas e atrações","Diversão para crianças e adultos."]],
+  inc:["Transporte","Guia acompanhante","Ingresso para o parque","Dia livre nas atrações"]},
+ {slug:"monte-siao-aguas-de-lindoia", title:"Monte Sião + Águas de Lindóia", local:"Sul de MG e Circuito das Águas", date:"2027-03-14", cats:["cidades"], img:"monte-siao-aguas-de-lindoia",
+  desc:"Duas cidades encantadoras em um só domingo: compras de tricô na capital nacional do tricô e as fontes de águas minerais de Águas de Lindóia.",
+  hl:[["Monte Sião","Malharias, lojas de inverno e peças de tricô."],["Águas de Lindóia","Fontes, praças arborizadas e o charme do Circuito das Águas."]],
+  inc:["Transporte","Guia acompanhante","City tour","Visita aos pontos turísticos"]},
+ {slug:"ilha-anchieta-roteiro-para-mulheres", title:"Ilha Anchieta – roteiro só para mulheres", local:"Ubatuba/SP", date:"2027-03-21", cats:["praia"], badge:"Só mulheres", img:"ilha-anchieta-mulheres",
+  desc:"Meninas, é dia de deixar a rotina de lado e colocar o pé na areia! Um roteiro exclusivo para mulheres com passeio de escuna e praias de águas cristalinas em Ubatuba.",
+  hl:[["Passeio de escuna","Navegando entre paisagens de tirar o fôlego."],["Ilha Anchieta","Mata Atlântica preservada e mar azul."],["Praia das 7 Fontes e Enseada","Mais paradas para aproveitar."]],
+  inc:["Transporte","Guia acompanhante","Passeio de escuna","Ilha Anchieta","Praia da Enseada","Praia das 7 Fontes"]},
+ {slug:"pico-do-lopo-abril", title:"Pico do Lopo – nascer do sol", local:"Extrema/MG", date:"2027-04-11", cats:["aventura"], img:"pico-do-lopo-abr",
+  desc:"Já imaginou assistir ao nascer do sol acima das nuvens? Trilha leve nas montanhas de Extrema, mirantes incríveis e cachoeira para fechar o passeio.",
+  hl:[["Nascer do sol","O céu mudando de cor sobre as montanhas."],["Trilha leve","Caminhada para aproveitar cada detalhe."],["Cachoeira","Para completar a aventura."]],
+  inc:["Transporte","Guia","Trilha leve","Experiência do nascer do sol","Visita à cachoeira"]},
+ {slug:"serra-negra", title:"Serra Negra", local:"Serra Negra/SP", date:"2027-04-18", cats:["cidades"], img:"serra-negra",
+  desc:"Uma das cidades mais charmosas do Circuito das Águas Paulista, com clima agradável, malharias e um city tour de trem.",
+  hl:[["City tour de trem","Conheça a cidade de um jeito diferente."],["Pontos turísticos","Construções históricas e praças."],["Comércio local","Malharias e lojinhas."]],
+  inc:["Transporte","Guia acompanhante","City tour de trem","Visita aos pontos turísticos"]},
+ {slug:"sao-thome-das-letras", title:"São Thomé das Letras", local:"São Thomé das Letras/MG", date:"2027-04-24", end:"2027-04-25", cats:["fds","aventura"], img:"sao-thome-das-letras",
+  desc:"Um final de semana inteiro na cidade mística de Minas Gerais: construções de pedra, grutas, cachoeiras e o pôr do sol na Pirâmide.",
+  hl:[["Gruta do Sobradinho","Contato com as formações rochosas."],["Vale das Borboletas e Cachoeira da Garganta","Natureza e banho de cachoeira."],["Pôr do sol na Pirâmide","O momento mais esperado da viagem."]],
+  inc:["Transporte","Hospedagem","Café da manhã","Almoço de sábado","Guia local","Gruta do Sobradinho","Vale das Borboletas","Cachoeira da Garganta","Pôr do sol na Pirâmide"]},
+ {slug:"curitiba-morretes", title:"Curitiba + passeio de trem a Morretes", local:"Curitiba e Morretes/PR", date:"2027-05-08", end:"2027-05-09", cats:["fds","cidades"], img:"curitiba-morretes",
+  desc:"Um final de semana pelos encantos do Paraná: os cartões-postais de Curitiba e um dos passeios de trem mais famosos do país, até Morretes.",
+  hl:[["Curitiba","Jardim Botânico, parques e pontos históricos."],["Passeio de trem","Pela Serra do Mar até Morretes."]],
+  inc:["Transporte","Guia acompanhante","Hospedagem","Café da manhã","City tour pelos pontos turísticos","Passeio de trem"]},
+ {slug:"rapel-cachoeira-votorantim", title:"Rapel na cachoeira", local:"Votorantim/SP", date:"2027-05-16", cats:["aventura"], img:"rapel-cachoeira",
+  desc:"Descer uma cachoeira com cordas, sentindo a força da água. Um dia para sair da zona de conforto e desafiar seus limites.",
+  hl:[["Rapel","Descida cheia de emoção, com equipamentos de segurança."],["Cachoeira","Cenário natural para se conectar com a natureza."]],
+  inc:["Transporte","Guia","Equipamentos de segurança","Experiência na cachoeira","Rapel"]},
+ {slug:"sao-roque-rota-do-vinho", title:"São Roque – Rota do Vinho", local:"São Roque/SP", date:"2027-05-23", cats:["cidades"], img:"sao-roque",
+  desc:"Um domingo entre vinhedos, sabores e paisagens na Terra do Vinho, com visita a vinícolas e lojas de produtos artesanais.",
+  hl:[["Vinícolas","Propriedades charmosas e produção de vinhos."],["Sabores locais","Vinhos, queijos, doces e produtos artesanais."]],
+  inc:["Transporte","Guia local","Café da manhã","Visita a vinícolas","Visita aos pontos turísticos"]},
+ {slug:"brotas-maio-2027", title:"Brotas – Rafting e aventura", local:"Brotas/SP", date:"2027-05-30", cats:["aventura"], img:"brotas-mai27",
+  desc:"Um dia de muita adrenalina, água e aventura na capital do turismo de aventura. Rafting, stand up paddle, canoagem, tirolesa e cachoeira.",
+  hl:[["Rafting","Enfrente as corredeiras em equipe."],["Stand up e canoagem","Equilíbrio e contato com o rio."],["Tirolesa e cachoeira","Para fechar com emoção."]],
+  inc:["Transporte","Guia","Almoço","Rafting","Stand up paddle","Canoagem","Tirolesa","Visita à cachoeira"]},
+ {slug:"campos-do-jordao", title:"Campos do Jordão", local:"Campos do Jordão/SP", date:"2027-06-13", cats:["cidades"], img:"campos-do-jordao",
+  desc:"Um pedacinho da Europa no Brasil, em pleno inverno: arquitetura europeia, gastronomia e a vista panorâmica da Serra da Mantiqueira.",
+  hl:[["Pico do Itapeva","Mirante com vista para a Serra da Mantiqueira."],["Vila Capivari","Tarde livre no centro turístico."]],
+  inc:["Transporte","Guia local","City tour","Visita ao Pico do Itapeva","Visita aos pontos turísticos","Tarde livre no centro turístico"]},
+ {slug:"pedra-do-bau", title:"Pedra do Baú", local:"São Bento do Sapucaí/SP", date:"2027-06-27", cats:["aventura"], badge:"Nível médio a alto", img:"pedra-do-bau",
+  desc:"Uma experiência nas alturas da Serra da Mantiqueira para quem gosta de superar desafios. A trilha exige disposição, preparo físico e espírito aventureiro.",
+  hl:[["Pedra do Baú","Formações rochosas gigantes e vistas incríveis."],["Trilha de nível médio a alto","Com equipamentos de segurança."]],
+  inc:["Transporte","Guia","Trilha de nível médio a alto","Equipamentos de segurança","Seguro viagem"]},
+ {slug:"maria-fumaca-jaguariuna-pedreira", title:"Maria-Fumaça + Pedreira", local:"Campinas, Jaguariúna e Pedreira/SP", date:"2027-07-11", cats:["cidades","familia"], img:"maria-fumaca-pedreira",
+  desc:"Uma viagem no tempo sobre trilhos, a bordo de uma locomotiva histórica, e depois um passeio pela cidade da porcelana.",
+  hl:[["Maria-Fumaça","De Campinas a Jaguariúna pelos trilhos da antiga Mogiana."],["Pedreira","A cidade da porcelana."]],
+  inc:["Transporte","Guia acompanhante","Maria-Fumaça de Campinas a Jaguariúna","City tour em Pedreira","Visita aos pontos turísticos"]},
+ {slug:"zoologico-de-sao-paulo", title:"Zoológico de São Paulo", local:"São Paulo/SP", date:"2027-07-18", cats:["familia"], img:"zoologico-sp",
+  desc:"Girafas, leões, elefantes e zebras de pertinho. Um dia para tirar os pequenos da rotina e criar memórias em família.",
+  hl:[["Animais do mundo todo","Observação de espécies incríveis."],["Dia livre no zoo","Aproveite o parque no seu ritmo."]],
+  inc:["Transporte","Guia","Ingresso do zoológico","Dia livre no parque"]},
+ {slug:"caverna-do-diabo", title:"Caverna do Diabo + Cachoeira Garganta do Diabo", local:"Eldorado/SP – Vale do Ribeira", date:"2027-08-08", cats:["aventura"], img:"caverna-do-diabo",
+  desc:"Uma das cavernas mais famosas do Brasil, com salões gigantes, estalactites e estalagmites, e as águas cristalinas da Garganta do Diabo.",
+  hl:[["Caverna do Diabo","Exploração subterrânea entre formações impressionantes."],["Garganta do Diabo","Cachoeira e piscinas naturais."]],
+  inc:["Transporte","Guia","Visitação à Caverna do Diabo","Cachoeira Garganta do Diabo","Piscinas naturais"]},
+ {slug:"monte-alegre-do-sul", title:"Monte Alegre do Sul", local:"Monte Alegre do Sul/SP", date:"2027-08-29", cats:["cidades"], img:"monte-alegre-do-sul",
+  desc:"Uma cidadezinha cheia de charme e tradição no interior paulista, conhecida pelos morangos e pelas cachaças artesanais.",
+  hl:[["City tour","Pontos turísticos e construções históricas."],["Sabores da região","Morangos, cachaças e delícias típicas."]],
+  inc:["Transporte","Guia local","City tour","Almoço"]},
+ {slug:"pico-do-lopo-setembro", title:"Pico do Lopo – nascer do sol", local:"Extrema/MG", date:"2027-09-05", cats:["aventura"], img:"pico-do-lopo-set",
+  desc:"Nova data para ver o dia nascer acima das nuvens. Trilha leve, mirantes e cachoeira nas montanhas de Extrema.",
+  hl:[["Nascer do sol","Um espetáculo da natureza."],["Trilha leve","Para quem está começando."],["Cachoeira","Para completar o passeio."]],
+  inc:["Transporte","Guia","Trilha leve","Experiência do nascer do sol","Visita à cachoeira"]},
+ {slug:"holambra-expoflora", title:"Holambra – Expoflora e girassóis", local:"Holambra/SP", date:"2027-09-12", cats:["cidades","familia"], img:"holambra",
+  desc:"Um mar de flores na Cidade das Flores: campos de girassóis e um dia inteiro na Expoflora, a maior exposição de flores e plantas ornamentais da América Latina.",
+  hl:[["Campos de girassóis","Fotos lindas no meio do mar amarelo."],["Expoflora","Dia livre para aproveitar o evento."]],
+  inc:["Transporte","Guia local","Visita aos campos de girassóis","Ingresso para a Expoflora","Dia livre no evento"]},
+ {slug:"aparecida-do-norte", title:"Aparecida do Norte", local:"Aparecida/SP", date:"2027-10-17", cats:["fe"], img:"aparecida",
+  desc:"Um dia de fé, gratidão e emoção no maior santuário mariano do Brasil, no mês da Padroeira.",
+  hl:[["Santuário Nacional","Momento de oração e as celebrações na Basílica."],["Capela das Velas","Para acender sua vela e fazer seus pedidos."]],
+  inc:["Transporte","Guia acompanhante","Visita aos pontos turísticos","Dia livre no Santuário e na Basílica"]},
+ {slug:"vale-das-ostras", title:"Vale das Ostras + Cachoeira do Meu Deus", local:"Eldorado/SP – Vale do Ribeira", date:"2027-11-14", cats:["aventura"], img:"vale-das-ostras",
+  desc:"Um paraíso escondido na Mata Atlântica: uma trilha com 12 cachoeiras, piscinas naturais e a Cachoeira do Meu Deus.",
+  hl:[["Trilha com 12 cachoeiras","Cada parada revela um cenário diferente."],["Cachoeira do Meu Deus","O grande destaque do roteiro."],["Piscinas naturais","Para contemplar e aproveitar."]],
+  inc:["Transporte","Guia","Trilha pelo Vale das Ostras","12 cachoeiras","Cachoeira do Meu Deus","Piscinas naturais"]},
+ {slug:"praia-da-enseada-guaruja-dez-2027", title:"Praia da Enseada – Guarujá", local:"Guarujá/SP", date:"2027-12-12", cats:["praia"], img:"guaruja-dez27",
+  desc:"Para fechar o ano: um domingo inteirinho de mar e brisa na Praia da Enseada, com ducha disponível antes do retorno.",
+  hl:[["Dia livre na Enseada","Mar, sol e orla cheia de opções."],["Ducha antes de voltar","Para pegar a estrada sem areia."]],
+  inc:["Transporte","Guia acompanhante","Dia livre na Praia da Enseada","Ducha antes do retorno"]}
+];
+
+const REVIEWS = [
+ ["Klayton L.","Excelente experiência com a Adventurous Life! Atendimento maravilhoso, organização, pontualidade e muito cuidado com os clientes. Super recomendo e já estou ansioso para a próxima viagem!"],
+ ["Leticia O.","Já é a segunda excursão que faço com elas e sinceramente acho maravilhoso, cada momento de lembrança e risadas que tive, amo muito e pode ter certeza que sempre irei indicar!"],
+ ["Gabriel P.","Tudo sensacional e bem organizado! Eles tiram todas as dúvidas, dão suporte necessário e o pacote de viagem é incrível ✨"],
+ ["Pâmela P.","Agência maravilhosa, equipe atenciosa, profissionais excelentes! Indico a todos ❣️"],
+ ["Reginaldo S.","Minha segunda viagem com Adventurous e amo viajar com eles. Super recomendo 🙏🥰❤️"],
+ ["Raquel H.","Super recomendo, muito agradável, passeio top, com certeza irei mais vezes... ameeei"],
+ ["Erik O.","Incrível, muito top, melhor experiência já vivida."],
+ ["Simone C.","Tudo de bom, experiência incrível."],
+ ["Maria Eduarda P.","Os melhores, sem dúvidas!"]
+];
+
+/* ---------- utilidades ---------- */
+const MES = ["Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"];
+const MES_LONGO = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+const DIA = ["domingo","segunda-feira","terça-feira","quarta-feira","quinta-feira","sexta-feira","sábado"];
+const d = s => { const [y,m,dd] = s.split("-").map(Number); return new Date(y, m-1, dd); };
+const today = new Date(); today.setHours(0,0,0,0);
+TRIPS.forEach(t => { t.d = d(t.date); t.e = t.end ? d(t.end) : t.d; t.past = t.e < today; t.key = t.d.getFullYear()+"-"+t.d.getMonth(); });
+const fmtDate = t => {
+  if (t.end) return `${String(t.d.getDate()).padStart(2,"0")} e ${String(t.e.getDate()).padStart(2,"0")} de ${MES_LONGO[t.e.getMonth()]} de ${t.e.getFullYear()}`;
+  return `${t.d.getDate()} de ${MES_LONGO[t.d.getMonth()]} de ${t.d.getFullYear()}`;
+};
+const fmtDay = t => t.end ? "Sábado e domingo · fim de semana" : DIA[t.d.getDay()].replace(/^./, c=>c.toUpperCase());
+const shortDate = t => `${String(t.d.getDate()).padStart(2,"0")}/${String(t.d.getMonth()+1).padStart(2,"0")}${t.end?" a "+String(t.e.getDate()).padStart(2,"0")+"/"+String(t.e.getMonth()+1).padStart(2,"0"):""}`;
+const waLink = t => {
+  const msg = t ? `Olá, Adventurous Life! 🚩 Vim pelo site e quero reservar o passeio *${t.title}* (${shortDate(t)}/${t.e.getFullYear()}). Pode me passar valores e disponibilidade?`
+               : "Olá, Adventurous Life! 🚩 Vim pelo site e gostaria de saber mais sobre os passeios.";
+  return `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+};
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const tagHTML = c => `<span class="tag" style="background:${CATS[c].color}">${CATS[c].label}</span>`;
+
+document.querySelectorAll("[data-wa]").forEach(a => { a.href = waLink(); a.target = "_blank"; a.rel = "noopener"; });
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+/* ---------- próxima saída ---------- */
+const upcoming = TRIPS.filter(t => !t.past).sort((a,b)=>a.d-b.d);
+const next = upcoming[0];
+if (next) {
+  const tk = document.getElementById("next-ticket");
+  tk.href = "#/roteiro/" + next.slug;
+  tk.innerHTML = `<small>Próxima saída</small><b>${esc(next.title)}</b><div class="t-row"><span>${shortDate(next)} · ${next.end?"fim de semana":DIA[next.d.getDay()]}</span><em>Ver →</em></div>`;
+}
+document.querySelector("[data-count]").textContent = TRIPS.filter(t=>t.d.getFullYear()===2027).length + " roteiros";
+
+/* ---------- agenda ---------- */
+const state = { cat:"todos", month:"todos", past:false };
+const grid = document.getElementById("grid");
+const catChips = document.getElementById("cat-chips");
+const monthChips = document.getElementById("month-chips");
+
+function cardHTML(t){
+  return `<article class="card${t.past?" past":""}">
+    <a class="pic" href="#/roteiro/${t.slug}" tabindex="-1" aria-hidden="true">
+      <img src="img/roteiros/${t.img}.jpg" alt="" loading="lazy" width="760" height="950">
+      <span class="stamp"><b>${String(t.d.getDate()).padStart(2,"0")}${t.end?"–"+String(t.e.getDate()).padStart(2,"0"):""}</b><span>${MES[t.d.getMonth()]} ${String(t.d.getFullYear()).slice(2)}</span></span>
+      ${t.badge?`<span class="badge-wk">${t.badge}</span>`:(t.end?`<span class="badge-wk">Fim de semana</span>`:"")}
+    </a>
+    <div class="body">
+      <div class="tags">${t.cats.map(tagHTML).join("")}</div>
+      <h3><a href="#/roteiro/${t.slug}">${esc(t.title)}</a></h3>
+      <div class="meta"><svg><use href="#i-pin"/></svg>${esc(t.local)}</div>
+      <div class="actions">
+        <span class="more">${t.past?"Passeio realizado":"Ver roteiro"} <svg><use href="#i-arrow"/></svg></span>
+        ${t.past?"":`<a class="wa-mini" href="${waLink(t)}" target="_blank" rel="noopener" aria-label="Reservar ${esc(t.title)} pelo WhatsApp"><svg><use href="#i-wa"/></svg></a>`}
+      </div>
+    </div>
+  </article>`;
+}
+
+function renderChips(){
+  const pool = TRIPS.filter(t => state.past || !t.past);
+  const count = c => c==="todos" ? pool.length : pool.filter(t=>t.cats.includes(c)).length;
+  catChips.innerHTML = [["todos","Todos",null], ...Object.entries(CATS).map(([k,v])=>[k,v.label,v.color])]
+    .map(([k,l,c]) => `<button type="button" class="chip" data-cat="${k}" aria-pressed="${state.cat===k}">${c?`<span class="dot" style="background:${c}"></span>`:""}${l}<span class="n">${count(k)}</span></button>`).join("");
+  const inCat = pool.filter(t => state.cat==="todos" || t.cats.includes(state.cat));
+  const keys = [...new Set(pool.map(t=>t.key))];
+  monthChips.innerHTML = `<button type="button" class="chip" data-month="todos" aria-pressed="${state.month==="todos"}">Todos os meses</button>` +
+    keys.map(k => { const [y,m] = k.split("-").map(Number); const has = inCat.some(t=>t.key===k);
+      return `<button type="button" class="chip" data-month="${k}" aria-pressed="${state.month===k}" ${has?"":"disabled"}>${MES[m]}${y!==2027?" "+String(y).slice(2):""}</button>`; }).join("");
+}
+
+function renderGrid(){
+  let list = TRIPS.filter(t => (state.past || !t.past) && (state.cat==="todos" || t.cats.includes(state.cat)) && (state.month==="todos" || t.key===state.month));
+  list.sort((a,b)=>a.d-b.d);
+  grid.innerHTML = list.length ? list.map(cardHTML).join("") : `<div class="empty">Nenhum passeio com esses filtros. <button type="button" class="chip" style="margin-left:8px" onclick="state.cat='todos';state.month='todos';update()">Limpar filtros</button></div>`;
+  const label = state.cat==="todos" ? "passeios" : `passeios de ${CATS[state.cat].label.toLowerCase()}`;
+  document.getElementById("result-line").textContent = `${list.length} ${list.length===1?label.replace("passeios","passeio"):label}${state.month!=="todos" ? " em "+MES_LONGO[+state.month.split("-")[1]] : ""}`;
+  document.getElementById("show-past").hidden = state.past || !TRIPS.some(t=>t.past);
+}
+function update(){ renderChips(); renderGrid(); }
+catChips.addEventListener("click", e => { const b = e.target.closest("[data-cat]"); if(!b) return; state.cat = b.dataset.cat;
+  if (state.month!=="todos" && !TRIPS.some(t=>t.key===state.month && (state.cat==="todos"||t.cats.includes(state.cat)) && (state.past||!t.past))) state.month="todos"; update(); });
+monthChips.addEventListener("click", e => { const b = e.target.closest("[data-month]"); if(!b || b.disabled) return; state.month = b.dataset.month; update(); });
+document.querySelector("#show-past button").addEventListener("click", () => { state.past = true; update(); });
+update();
+
+/* rodapé: tipos */
+document.getElementById("foot-cats").innerHTML = Object.entries(CATS).map(([k,v]) => `<li><a href="#agenda" data-goto="${k}">${v.label}</a></li>`).join("");
+document.getElementById("foot-cats").addEventListener("click", e => { const a = e.target.closest("[data-goto]"); if(!a) return; state.cat = a.dataset.goto; state.month="todos"; update(); });
+
+/* calendário */
+document.getElementById("cal-list").innerHTML = TRIPS.filter(t=>t.d.getFullYear()===2027).slice(0,10)
+  .map(t => `<li><b>${shortDate(t).split(" ")[0]}</b><a href="#/roteiro/${t.slug}" style="text-decoration:none">${esc(t.title.split(" – ")[0])}</a></li>`).join("");
+const lb = document.getElementById("lb");
+document.getElementById("open-cal").addEventListener("click", () => { lb.classList.add("open"); document.getElementById("lb-close").focus(); });
+document.getElementById("lb-close").addEventListener("click", () => lb.classList.remove("open"));
+lb.addEventListener("click", e => { if (e.target === lb) lb.classList.remove("open"); });
+
+/* avaliações */
+document.getElementById("reviews").innerHTML = REVIEWS.map(([n,t]) => `<blockquote class="review rv"><div class="stars" aria-label="5 estrelas">★★★★★</div><p>${esc(t)}</p><footer><span class="av" aria-hidden="true">${n[0]}</span><span><b>${esc(n)}</b>Avaliação no Google</span></footer></blockquote>`).join("");
+
+/* ---------- página do roteiro ---------- */
+const page = document.getElementById("trip-page");
+const content = document.getElementById("trip-content");
+let lastFocus = null, lastScroll = 0;
+
+function openTrip(slug){
+  const t = TRIPS.find(x => x.slug === slug);
+  if (!t) { closeTrip(); return; }
+  const related = TRIPS.filter(x => x !== t && !x.past && x.cats.some(c=>t.cats.includes(c))).sort((a,b)=>a.d-b.d).slice(0,3);
+  content.innerHTML = `
+  <div class="wrap trip">
+    <div class="trip-art"><img src="img/roteiros/${t.img}.jpg" alt="Arte oficial do passeio ${esc(t.title)}"><small>Arte oficial do roteiro</small></div>
+    <div>
+      <div class="tags">${t.cats.map(tagHTML).join("")}${t.badge?`<span class="tag" style="background:var(--flag)">${t.badge}</span>`:""}</div>
+      <h1 id="trip-title">${esc(t.title)}</h1>
+      <div class="when">
+        <span class="pill"><svg><use href="#i-cal"/></svg>${fmtDate(t)}</span>
+        <span class="pill"><svg><use href="#i-clock"/></svg>${fmtDay(t)}</span>
+        <span class="pill"><svg><use href="#i-pin"/></svg>${esc(t.local)}</span>
+      </div>
+      <p class="desc">${esc(t.desc)}</p>
+      <h2>O que te espera</h2>
+      <ul class="hl">${t.hl.map((h,i)=>`<li><span class="n">${i+1}</span><div><b>${esc(h[0])}</b><span>${esc(h[1])}</span></div></li>`).join("")}</ul>
+      <h2>O pacote inclui</h2>
+      <ul class="inc">${t.inc.map(i=>`<li><svg><use href="#i-check"/></svg>${esc(i)}</li>`).join("")}</ul>
+      <div class="box">
+        <h3>${t.past ? "Este passeio já aconteceu" : "Garanta sua vaga"}</h3>
+        <p>${t.past ? "Fique de olho na agenda: novas datas aparecem por aqui e no Instagram." : "As vagas são limitadas. Chame no WhatsApp para saber os valores e as formas de pagamento."}</p>
+        <ul>
+          <li><svg><use href="#i-pin"/></svg>Saídas de Salto, Indaiatuba e Campinas. Ponto e horário confirmados na reserva.</li>
+          <li><svg><use href="#i-card"/></svg>Parcelamento no cartão disponível.</li>
+          <li><svg><use href="#i-shield"/></svg>Agência cadastrada no Cadastur.</li>
+        </ul>
+        <a class="btn btn-wa" href="${waLink(t)}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>${t.past ? "Perguntar sobre novas datas" : "Quero reservar este passeio"}</a>
+      </div>
+    </div>
+  </div>
+  ${related.length ? `<div class="related"><div class="wrap"><h2>Você também pode gostar</h2><div class="grid">${related.map(cardHTML).join("")}</div></div></div>` : ""}`;
+  document.title = `${t.title} · ${shortDate(t)} | Adventurous Life`;
+  if (!page.classList.contains("open")) { lastFocus = document.activeElement; lastScroll = window.scrollY; }
+  page.classList.add("open"); page.setAttribute("aria-hidden","false");
+  document.body.style.overflow = "hidden";
+  page.scrollTop = 0;
+  document.getElementById("trip-back").focus({preventScroll:true});
+}
+function closeTrip(){
+  if (!page.classList.contains("open")) return;
+  page.classList.remove("open"); page.setAttribute("aria-hidden","true");
+  document.body.style.overflow = "";
+  document.title = "Adventurous Life | Passeios e viagens em grupo saindo de Indaiatuba, Salto e Campinas";
+  if (lastFocus && lastFocus.focus) lastFocus.focus({preventScroll:true});
+}
+function route(){
+  const m = location.hash.match(/^#\/roteiro\/([\w-]+)/);
+  if (m) openTrip(m[1]); else closeTrip();
+}
+window.addEventListener("hashchange", route);
+document.getElementById("trip-back").addEventListener("click", () => {
+  history.replaceState(null, "", "#agenda"); closeTrip();
+  document.getElementById("agenda").scrollIntoView({behavior:"instant", block:"start"});
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") { if (lb.classList.contains("open")) lb.classList.remove("open"); else if (page.classList.contains("open")) document.getElementById("trip-back").click(); }
+});
+document.getElementById("trip-share").addEventListener("click", async () => {
+  const url = location.href, title = document.title;
+  try { if (navigator.share) { await navigator.share({title, url}); return; } await navigator.clipboard.writeText(url);
+    const s = document.querySelector("#trip-share span"); const old = s.textContent; s.textContent = "Link copiado!"; setTimeout(()=>s.textContent=old, 2000);
+  } catch(_) {}
+});
+route();
+
+/* header e animações */
+const top_ = document.getElementById("top");
+addEventListener("scroll", () => top_.classList.toggle("scrolled", scrollY > 10), {passive:true});
+const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } }), {rootMargin:"0px 0px -8% 0px"}) : null;
+document.querySelectorAll(".rv").forEach(el => io ? io.observe(el) : el.classList.add("in"));
+</script>
+</body>
+</html>
